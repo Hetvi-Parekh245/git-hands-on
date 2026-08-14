@@ -1,6 +1,6 @@
 # Git Hands-on Practice 
 
-This Repository is practicing Git and GitHub.
+This Repository is a hands-on Git and GitHub practice project.
 
 ## Login Feature
 

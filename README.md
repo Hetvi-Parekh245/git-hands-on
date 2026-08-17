@@ -11,3 +11,7 @@ This section is being developed on the feature-login branch.
 This repository is being used for hands-on Git and GitHub practice.
 
 This line was directly added from GitHub.
+
+## Local Development
+
+This change was made from my local machine.

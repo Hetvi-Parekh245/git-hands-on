@@ -5,3 +5,7 @@ This Repository is a hands-on Git and GitHub practice project.
 ## Login Feature
 
 This section is being developed on the feature-login branch.
+
+## GitHub Practice
+
+This repository is being used for hands-on Git and GitHub practice.

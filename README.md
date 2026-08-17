@@ -15,3 +15,6 @@ This line was directly added from GitHub.
 ## Local Development
 
 This change was made from my local machine.
+## Remote Development
+
+This change was made directly on GitHub.

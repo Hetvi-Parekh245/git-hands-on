@@ -9,3 +9,5 @@ This section is being developed on the feature-login branch.
 ## GitHub Practice
 
 This repository is being used for hands-on Git and GitHub practice.
+
+This line was directly added from GitHub.
